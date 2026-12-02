@@ -18,4 +18,3 @@ vim.opt.clipboard = "unnamedplus" -- use system clipboard as default register
 
 vim.g.snacks_animate = false
 vim.opt.conceallevel = 0
-vim.opt.statuscolumn = "%s %{v:relnum} %{v:lnum}"
